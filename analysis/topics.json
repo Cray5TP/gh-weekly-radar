@@ -1,0 +1,4 @@
+{"Claude Code": "claude-code in:name,description,topics",
+ "MCP": "mcp-server OR model-context-protocol in:name,description",
+ "Blender": "blender addon OR blender in:name,description,topics",
+ "LLM": "llm in:name,description,topics"}

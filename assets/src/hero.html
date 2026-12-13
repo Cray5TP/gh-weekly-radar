@@ -1,0 +1,18 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="common.css"><style>
+.frame{width:1280px;height:640px;padding:64px 72px;display:grid;grid-template-columns:1.25fr 1fr;gap:56px;align-items:center}
+h1{font:800 60px/1.04 Inter;letter-spacing:-.035em;margin:22px 0 20px}h1 em{font-style:normal;background:linear-gradient(90deg,var(--fable),var(--sonnet));-webkit-background-clip:text;color:transparent}
+p.sub{font:400 21px/1.45 Inter;color:var(--text-secondary);max-width:560px}.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:34px}
+.stat{padding:36px 36px 30px;position:relative}.stat .big{white-space:nowrap;font:700 76px/1 'JetBrains Mono';letter-spacing:-.04em;margin:14px 0 10px}.stat .lbl{font:500 18px/1.4 Inter}
+.stat .note{font:400 14px/1.5 Inter;color:var(--text-secondary);margin-top:14px}.bars{margin-top:22px;display:grid;gap:10px}.bar{height:14px;border-radius:4px}
+.row{display:flex;justify-content:space-between;font:500 13px 'JetBrains Mono';color:var(--text-secondary);margin-bottom:5px}.row b{color:var(--text-primary);font-weight:500}
+.badge{position:absolute;top:22px;right:22px;font:600 12px 'JetBrains Mono';color:#0b0c0e;background:var(--haiku);padding:5px 9px;border-radius:6px}
+</style></head><body><div class="frame"><div>
+<div class="eyebrow">one file · standard library only · gh-weekly-radar</div>
+<h1>One page a week,<br>not <em>an endless<br>trending feed</em>.</h1>
+<p class="sub">Searches GitHub for repos 7 to 21 days old, skips what you have already seen, and flags which ones would run code if you installed them.</p>
+<div class="chips"><span class="chip"><span class="dot" style="background:var(--fable)"></span>gh api <small>search</small></span><span class="chip"><span class="dot" style="background:var(--haiku)"></span>_seen.json <small>no repeats</small></span><span class="chip"><span class="dot" style="background:var(--sonnet)"></span>install risk <small>label</small></span></div></div>
+<div class="card stat"><span class="badge">MEASURED</span><div class="eyebrow">4 topics · real run, 2026-12-13</div>
+<div class="big">480 → 16</div><div class="lbl">matching repos became 16 new rows on one page</div>
+<div class="bars"><div><div class="row"><span>matching on GitHub</span><b>480</b></div><div class="bar" style="background:var(--surface-2);border:1px solid var(--line);width:100%"></div></div>
+<div><div class="row"><span>listed, first sighting</span><b>16</b></div><div class="bar" style="background:var(--fable);width:3.3%"></div></div></div>
+<div class="note">30 s end to end (10 s of API time, rest is a 1 s politeness delay per request).</div></div></div></body></html>

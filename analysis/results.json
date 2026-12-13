@@ -1,0 +1,74 @@
+{
+ "date": "2026-12-13",
+ "topics": [
+  "Claude Code",
+  "MCP",
+  "Blender",
+  "LLM"
+ ],
+ "window_days": "7-21",
+ "min_stars": 30,
+ "limit_per_topic": 5,
+ "matching_repos_per_topic": {
+  "claude-code in:name,description,topics": 253,
+  "mcp-server OR model-context-protocol in:name,description": 51,
+  "blender addon OR blender in:name,description,topics": 33,
+  "llm in:name,description,topics": 143
+ },
+ "matching_total": 480,
+ "repos_listed_new": 16,
+ "api_calls": {
+  "search": 4,
+  "contents": 16,
+  "errors": 0
+ },
+ "seconds_total": 29.7,
+ "seconds_polite_delay": 20,
+ "seconds_net": 9.7,
+ "by_risk": {
+  "runs code - review first": 12,
+  "docs/data only - low": 4
+ },
+ "top": [
+  {
+   "topic": "MCP",
+   "name": "wrong-nebula/sculta",
+   "stars": 22280,
+   "per_day": 2025.5,
+   "age": 11,
+   "risk": "runs code - review first"
+  },
+  {
+   "topic": "LLM",
+   "name": "HKUDS/Game-Anything",
+   "stars": 6866,
+   "per_day": 980.9,
+   "age": 7,
+   "risk": "runs code - review first"
+  },
+  {
+   "topic": "LLM",
+   "name": "Covex-Code/covex-neuron",
+   "stars": 3473,
+   "per_day": 434.1,
+   "age": 8,
+   "risk": "runs code - review first"
+  },
+  {
+   "topic": "LLM",
+   "name": "alesha-pro/llm.asm",
+   "stars": 7259,
+   "per_day": 403.3,
+   "age": 18,
+   "risk": "runs code - review first"
+  },
+  {
+   "topic": "Claude Code",
+   "name": "nexu-io/opengame",
+   "stars": 6810,
+   "per_day": 378.3,
+   "age": 18,
+   "risk": "runs code - review first"
+  }
+ ]
+}
