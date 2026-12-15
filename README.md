@@ -25,6 +25,12 @@
 
 <p align="center"><img src="assets/flow.gif" alt="search, filter, inspect, report" width="88%"></p>
 
+## Before → After
+
+<p align="center"><img src="assets/before-after.png" alt="Before and after" width="100%"></p>
+
+Left: the raw GitHub search API response for one repo. Right: the real report rows `gh_weekly_radar.py` produced for two topics. Regenerate with `python analysis/before_after.py` (needs an authenticated `gh`).
+
 ## 🤔 Why
 
 "Trending" pages show what is hot today, which is mostly noise or already-famous projects. What is more useful is repos that are one to three weeks old and already have stars. This tool searches by topic for exactly that window, remembers what it has already shown you, and flags which repos would run code if you installed them. It never clones or installs anything. Run it once a week from cron or a scheduler and read one page.

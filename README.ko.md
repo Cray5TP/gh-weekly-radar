@@ -20,6 +20,12 @@
 
 <p align="center"><img src="assets/flow.gif" alt="검색, 걸러내기, 점검, 보고서" width="88%"></p>
 
+## 전후 비교
+
+<p align="center"><img src="assets/before-after.png" alt="Before and after" width="100%"></p>
+
+왼쪽은 GitHub 검색 API가 repo 하나에 돌려주는 원본 응답, 오른쪽은 `gh_weekly_radar.py`가 두 주제로 만든 실제 보고서 줄이에요. `python analysis/before_after.py`로 다시 만들 수 있어요(로그인된 `gh` 필요).
+
 ## 🤔 왜 만들었나요
 
 "트렌딩" 페이지는 오늘 뜨거운 것, 즉 대부분 잡음이거나 이미 유명한 프로젝트를 보여 줘요. 더 쓸모 있는 건 만든 지 1~3주 된 저장소 중 이미 별을 모은 것들이에요. 이 도구는 주제별로 바로 그 기간만 검색하고, 이미 보여 준 건 기억하고, 설치하면 코드를 실행할 저장소에 표시를 달아요. 아무것도 복제하거나 설치하지 않아요. 크론이나 작업 스케줄러로 주 1회 돌리고 한 페이지만 읽으면 돼요.
