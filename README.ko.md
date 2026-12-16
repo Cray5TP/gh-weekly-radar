@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/hero.png" alt="끝없는 트렌딩 대신 일주일에 한 페이지: 검색된 480개가 새 16줄이 됐어요." width="100%"></p>
+<p align="center"><img src="assets/hero.ko.png" alt="끝없는 트렌딩 대신 일주일에 한 페이지: 검색된 480개가 새 16줄이 됐어요." width="100%"></p>
 
 <p align="center"><a href="README.md">🇺🇸 English</a></p>
 
@@ -16,13 +16,13 @@
 
 <p align="center"><a href="#-설치">🚀 설치</a> · <a href="#-결과">📊 결과</a> · <a href="#%EF%B8%8F-작동-방식">⚙️ 작동 방식</a></p>
 
-<p align="center"><img src="assets/results.png" alt="검색된 480개에서 목록 16줄까지 깔때기" width="100%"></p>
+<p align="center"><img src="assets/results.ko.png" alt="검색된 480개에서 목록 16줄까지 깔때기" width="100%"></p>
 
 <p align="center"><img src="assets/flow.gif" alt="검색, 걸러내기, 점검, 보고서" width="88%"></p>
 
 ## 전후 비교
 
-<p align="center"><img src="assets/before-after.png" alt="Before and after" width="100%"></p>
+<p align="center"><img src="assets/before-after.ko.png" alt="Before and after" width="100%"></p>
 
 왼쪽은 GitHub 검색 API가 repo 하나에 돌려주는 원본 응답, 오른쪽은 `gh_weekly_radar.py`가 두 주제로 만든 실제 보고서 줄이에요. `python analysis/before_after.py`로 다시 만들 수 있어요(로그인된 `gh` 필요).
 
@@ -60,11 +60,11 @@ python gh_weekly_radar.py --queries analysis/topics.json --limit 5   # 또는 pi
 - **16개 중 12개는 설치 전 검토가 필요해요.** 저장소 루트의 `package.json`, `Makefile` 같은 파일 이름만 보고 판단해요.
 
 <table><tr>
-<td width="50%"><img src="assets/fig1.png" alt="그림 1 주제별 검색 수"><br><sub><b>그림 1</b> 주제별 검색된 저장소: Claude Code 253, LLM 143, MCP 51, Blender 33.</sub></td>
-<td width="50%"><img src="assets/fig2.png" alt="그림 2 하루 별 수"><br><sub><b>그림 2</b> 새 저장소 16개 중 상위 8개의 하루 평균 별 수.</sub></td>
+<td width="50%"><img src="assets/fig1.ko.png" alt="그림 1 주제별 검색 수"><br><sub><b>그림 1</b> 주제별 검색된 저장소: Claude Code 253, LLM 143, MCP 51, Blender 33.</sub></td>
+<td width="50%"><img src="assets/fig2.ko.png" alt="그림 2 하루 별 수"><br><sub><b>그림 2</b> 새 저장소 16개 중 상위 8개의 하루 평균 별 수.</sub></td>
 </tr><tr>
-<td><img src="assets/fig3.png" alt="그림 3 설치 위험 표시"><br><sub><b>그림 3</b> 설치 위험 표시: "코드 실행" 12개, 문서·데이터뿐 4개.</sub></td>
-<td><img src="assets/fig4.png" alt="그림 4 나이"><br><sub><b>그림 4</b> 목록 저장소의 나이(일).</sub></td>
+<td><img src="assets/fig3.ko.png" alt="그림 3 설치 위험 표시"><br><sub><b>그림 3</b> 설치 위험 표시: "코드 실행" 12개, 문서·데이터뿐 4개.</sub></td>
+<td><img src="assets/fig4.ko.png" alt="그림 4 나이"><br><sub><b>그림 4</b> 목록 저장소의 나이(일).</sub></td>
 </tr></table>
 
 그 보고서의 실제 발췌예요(공개 저장소, 앞 5줄. 전체는 [analysis/sample-report.md](analysis/sample-report.md)):
