@@ -25,6 +25,10 @@
 
 <p align="center"><img src="assets/flow.gif" alt="search, filter, inspect, report" width="88%"></p>
 
+## 🌱 New here?
+
+GitHub is the website where programmers share their projects. Every day thousands of new ones appear, and the "trending" page mostly shows projects that are already famous. gh-weekly-radar asks GitHub for projects that are one to three weeks old and have already collected stars, then writes one short page per week with only the ones you have not seen before. It also warns you which ones would run code on your computer if you installed them, so you know to look first. It never downloads or installs anything. It suits developers who want to stay current on a topic without scrolling. **480 → 16** means GitHub found 480 matching projects, and after keeping the top few per topic and dropping repeats, only 16 rows were left to read.
+
 ## Before → After
 
 <p align="center"><img src="assets/before-after.png" alt="Before and after" width="100%"></p>
@@ -82,6 +86,8 @@ A real excerpt of that report (public repos, first rows; full file in [analysis/
 | LLM | [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm) | 7259 | 403.3 | 18 | runs code - review first |
 | Claude Code | [nexu-io/opengame](https://github.com/nexu-io/opengame) | 6810 | 378.3 | 18 | runs code - review first |
 
+**What good vs. bad looks like:** a short list is the point: 16 rows is about right for one coffee. More stars per day means a project is gaining attention faster, but it is only a hint, since stars can be bought. In the risk column, "runs code - review first" is the cautious label: read the project's page before installing. The "docs/data only" label is the lower-risk one, though even that is a hint and not a security check. Fewer errors is better (0 in this run).
+
 Stars per day is a crude heat number: a repo with thousands of stars in a week can also be star-farmed, so the table is a reading list, not a ranking of quality.
 
 ## ⚙️ How it works
@@ -108,6 +114,27 @@ Tests: `python -m unittest` (they mock `gh` and do not hit GitHub).
 - The risk label only looks at file names in the repo root. It is a hint, not a security review.
 - The numbers above are one run, one day, 4 topics. New-repo counts change daily.
 - Needs the `gh` CLI; there is no unauthenticated mode.
+
+## 📖 Words used here
+
+- **GitHub / repo (repository)**: GitHub is a website for sharing code; a repo is one project's folder of files there.
+- **Stars**: GitHub's "like" button. More stars means more people found the project interesting.
+- **Trending**: GitHub's page of projects that are popular right now.
+- **Topic**: a subject tag or search area, like "MCP" or "Blender".
+- **Markdown report**: a plain text page with simple formatting that opens nicely in many viewers.
+- **`gh` (GitHub CLI)**: GitHub's official command-line program. You log in with `gh auth login`.
+- **CLI**: a tool you use by typing commands.
+- **API / search API / contents API**: ways for programs to ask GitHub questions: search for projects, or list a project's files.
+- **Rate limit**: how many questions GitHub lets you ask per minute.
+- **`_seen.json`**: a small file the tool keeps to remember which projects it has already shown you.
+- **`package.json`, `setup.py`, `pyproject.toml`, `Makefile`**: files that, when present, usually mean the project can run install steps or code on your machine.
+- **Upstream / `git ls-remote` / clone / fetch**: upstream is the original online copy of a project; a clone is your own copy; `git ls-remote` asks the online copy for its latest version without downloading it.
+- **Cron / scheduler**: a tool that runs a job automatically at set times, like once a week.
+- **Standard library**: the tools that come built into Python, so nothing extra must be installed.
+- **JSON**: a plain-text way to write named values.
+- **Star-farmed**: stars bought or faked to make a project look popular.
+- **Selftest / mock / unittest**: built-in checks, pretending to be `gh` so no real GitHub call is needed, and Python's standard testing tool.
+- **MCP / Claude Code / LLM**: topics tracked in the sample run. MCP is a way to connect AI assistants to other tools, Claude Code is an AI coding assistant, and an LLM is a large language model, the kind of AI behind chatbots.
 
 ## ⭐ If this helped
 
